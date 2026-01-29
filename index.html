@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aqua Slebew</title>
+
+<style>
+:root {
+  --tosca: #1abc9c;
+  --tosca-dark: #148f77;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2fefe;
+}
+
+header {
+  background: var(--tosca);
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+.container {
+  padding: 30px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.produk {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.content {
+  padding: 15px;
+}
+
+.harga {
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--tosca-dark);
+}
+
+.btn {
+  display: block;
+  margin-top: 12px;
+  padding: 10px;
+  text-align: center;
+  background: var(--tosca);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: var(--tosca-dark);
+}
+
+footer {
+  background: #0f3d37;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>💧 Aqua Slebew</h1>
+  <p>Air Minum Segar & Berkualitas</p>
+</header>
+
+<div class="container">
+  <div class="produk">
+
+    <div class="card">
+      <img src="https://picsum.photos/400/300?water1" alt="Aqua 600ml">
+      <div class="content">
+        <h3>Aqua 600 ml</h3>
+        <p>Air mineral murni, praktis dibawa.</p>
+        <p class="harga">Rp 5.000</p>
+        <a class="btn" href="https://wa.me/6285117280720?text=Halo%20saya%20mau%20beli%20Aqua%20600ml">
+          Beli via WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://picsum.photos/400/300?water2" alt="Aqua 1.5L">
+      <div class="content">
+        <h3>Aqua 1.5 Liter</h3>
+        <p>Ukuran besar, cocok untuk keluarga.</p>
+        <p class="harga">Rp 7.000</p>
+        <a class="btn" href="https://wa.me/6285117280720?text=Halo%20saya%20mau%20beli%20Aqua%201.5L">
+          Beli via WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://picsum.photos/400/300?water3" alt="Aqua Galon">
+      <div class="content">
+        <h3>Aqua Galon</h3>
+        <p>Air minum keluarga, hemat & sehat.</p>
+        <p class="harga">Rp 19.000</p>
+        <a class="btn" href="https://wa.me/6285117280720?text=Halo%20saya%20mau%20beli%20Aqua%20Galon">
+          Beli via WhatsApp
+        </a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 Aqua Slebew | Air Sehat Untuk Semua</p>
+</footer>
+
+</body>
+  </html>
